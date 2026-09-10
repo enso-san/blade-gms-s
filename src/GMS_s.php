@@ -28,6 +28,7 @@ enum GMS_s: string
     case _24FPS_SELECT = 'GMS_s-24fps_select';
     case _24MP = 'GMS_s-24mp';
     case _2D = 'GMS_s-2d';
+    case _2D_2 = 'GMS_s-2d_2';
     case _2K = 'GMS_s-2k';
     case _2K_PLUS = 'GMS_s-2k_plus';
     case _2MP = 'GMS_s-2mp';
@@ -35,6 +36,7 @@ enum GMS_s: string
     case _30FPS_SELECT = 'GMS_s-30fps_select';
     case _360 = 'GMS_s-360';
     case _3D = 'GMS_s-3d';
+    case _3D_2 = 'GMS_s-3d_2';
     case _3D_ROTATION = 'GMS_s-3d_rotation';
     case _3G_MOBILEDATA = 'GMS_s-3g_mobiledata';
     case _3G_MOBILEDATA_BADGE = 'GMS_s-3g_mobiledata_badge';
@@ -247,6 +249,7 @@ enum GMS_s: string
     case APP_PROMO = 'GMS_s-app_promo';
     case APP_REGISTRATION = 'GMS_s-app_registration';
     case APP_SHORTCUT = 'GMS_s-app_shortcut';
+    case APP_SPARK = 'GMS_s-app_spark';
     case APPAREL = 'GMS_s-apparel';
     case APPROVAL = 'GMS_s-approval';
     case APPROVAL_DELEGATION = 'GMS_s-approval_delegation';
@@ -341,6 +344,7 @@ enum GMS_s: string
     case ATTACHMENT = 'GMS_s-attachment';
     case ATTRACTIONS = 'GMS_s-attractions';
     case ATTRIBUTION = 'GMS_s-attribution';
+    case AUDIO_CAPTURE = 'GMS_s-audio_capture';
     case AUDIO_DESCRIPTION = 'GMS_s-audio_description';
     case AUDIO_FILE = 'GMS_s-audio_file';
     case AUDIO_VIDEO_RECEIVER = 'GMS_s-audio_video_receiver';
@@ -465,12 +469,18 @@ enum GMS_s: string
     case BATTERY_ANDROID_SHIELD = 'GMS_s-battery_android_shield';
     case BATTERY_CHANGE = 'GMS_s-battery_change';
     case BATTERY_CHARGING_20 = 'GMS_s-battery_charging_20';
+    case BATTERY_CHARGING_20_2 = 'GMS_s-battery_charging_20_2';
     case BATTERY_CHARGING_30 = 'GMS_s-battery_charging_30';
+    case BATTERY_CHARGING_30_2 = 'GMS_s-battery_charging_30_2';
     case BATTERY_CHARGING_50 = 'GMS_s-battery_charging_50';
+    case BATTERY_CHARGING_50_2 = 'GMS_s-battery_charging_50_2';
     case BATTERY_CHARGING_60 = 'GMS_s-battery_charging_60';
+    case BATTERY_CHARGING_60_2 = 'GMS_s-battery_charging_60_2';
     case BATTERY_CHARGING_80 = 'GMS_s-battery_charging_80';
+    case BATTERY_CHARGING_80_2 = 'GMS_s-battery_charging_80_2';
     case BATTERY_CHARGING_90 = 'GMS_s-battery_charging_90';
     case BATTERY_CHARGING_FULL = 'GMS_s-battery_charging_full';
+    case BATTERY_CHARGING_FULL_2 = 'GMS_s-battery_charging_full_2';
     case BATTERY_ERROR = 'GMS_s-battery_error';
     case BATTERY_FULL = 'GMS_s-battery_full';
     case BATTERY_FULL_ALT = 'GMS_s-battery_full_alt';
@@ -506,10 +516,13 @@ enum GMS_s: string
     case BIKE_LANE = 'GMS_s-bike_lane';
     case BIKE_SCOOTER = 'GMS_s-bike_scooter';
     case BIOTECH = 'GMS_s-biotech';
+    case BITBUCKET = 'GMS_s-bitbucket';
     case BLANKET = 'GMS_s-blanket';
     case BLENDER = 'GMS_s-blender';
     case BLIND = 'GMS_s-blind';
     case BLINDS = 'GMS_s-blinds';
+    case BLINDS_2 = 'GMS_s-blinds_2';
+    case BLINDS_2_CLOSED = 'GMS_s-blinds_2_closed';
     case BLINDS_CLOSED = 'GMS_s-blinds_closed';
     case BLOCK = 'GMS_s-block';
     case BLOOD_PRESSURE = 'GMS_s-blood_pressure';
@@ -530,6 +543,7 @@ enum GMS_s: string
     case BODY_FAT = 'GMS_s-body_fat';
     case BODY_SYSTEM = 'GMS_s-body_system';
     case BOLT = 'GMS_s-bolt';
+    case BOLT_BOOST = 'GMS_s-bolt_boost';
     case BOMB = 'GMS_s-bomb';
     case BOOK = 'GMS_s-book';
     case BOOK_2 = 'GMS_s-book_2';
@@ -616,10 +630,12 @@ enum GMS_s: string
     case BUG_REPORT = 'GMS_s-bug_report';
     case BUILD = 'GMS_s-build';
     case BUILD_CIRCLE = 'GMS_s-build_circle';
+    case BULLET_CHART = 'GMS_s-bullet_chart';
     case BUNGALOW = 'GMS_s-bungalow';
     case BURST_MODE = 'GMS_s-burst_mode';
     case BUS_ALERT = 'GMS_s-bus_alert';
     case BUS_MAP_PIN = 'GMS_s-bus_map_pin';
+    case BUS_MAP_PIN_2 = 'GMS_s-bus_map_pin_2';
     case BUS_RAILWAY = 'GMS_s-bus_railway';
     case BUSINESS_CENTER = 'GMS_s-business_center';
     case BUSINESS_CHIP = 'GMS_s-business_chip';
@@ -691,11 +707,14 @@ enum GMS_s: string
     case CAR_FAN_MID_LOW_RIGHT = 'GMS_s-car_fan_mid_low_right';
     case CAR_FAN_MID_RIGHT = 'GMS_s-car_fan_mid_right';
     case CAR_FAN_RECIRCULATE = 'GMS_s-car_fan_recirculate';
+    case CAR_FAN_RECIRCULATE_2 = 'GMS_s-car_fan_recirculate_2';
     case CAR_GEAR = 'GMS_s-car_gear';
     case CAR_LOCK = 'GMS_s-car_lock';
     case CAR_MIRROR_HEAT = 'GMS_s-car_mirror_heat';
     case CAR_RENTAL = 'GMS_s-car_rental';
     case CAR_REPAIR = 'GMS_s-car_repair';
+    case CAR_SEAT_OFF = 'GMS_s-car_seat_off';
+    case CAR_SPARK = 'GMS_s-car_spark';
     case CAR_TAG = 'GMS_s-car_tag';
     case CARD_MEMBERSHIP = 'GMS_s-card_membership';
     case CARD_TRAVEL = 'GMS_s-card_travel';
@@ -747,6 +766,7 @@ enum GMS_s: string
     case CHAT_PASTE_GO = 'GMS_s-chat_paste_go';
     case CHAT_PASTE_GO_2 = 'GMS_s-chat_paste_go_2';
     case CHECK = 'GMS_s-check';
+    case CHECK_ALERT = 'GMS_s-check_alert';
     case CHECK_BOX = 'GMS_s-check_box';
     case CHECK_BOX_OUTLINE_BLANK = 'GMS_s-check_box_outline_blank';
     case CHECK_CIRCLE = 'GMS_s-check_circle';
@@ -839,6 +859,7 @@ enum GMS_s: string
     case CODE = 'GMS_s-code';
     case CODE_BLOCKS = 'GMS_s-code_blocks';
     case CODE_OFF = 'GMS_s-code_off';
+    case CODE_XML = 'GMS_s-code_xml';
     case COFFEE = 'GMS_s-coffee';
     case COFFEE_MAKER = 'GMS_s-coffee_maker';
     case COGNITION = 'GMS_s-cognition';
@@ -934,11 +955,14 @@ enum GMS_s: string
     case CREDIT_CARD_GEAR = 'GMS_s-credit_card_gear';
     case CREDIT_CARD_HEART = 'GMS_s-credit_card_heart';
     case CREDIT_CARD_OFF = 'GMS_s-credit_card_off';
+    case CREDIT_CARD_SPARK = 'GMS_s-credit_card_spark';
     case CREDIT_SCORE = 'GMS_s-credit_score';
     case CRIB = 'GMS_s-crib';
     case CRISIS_ALERT = 'GMS_s-crisis_alert';
     case CROP = 'GMS_s-crop';
     case CROP_16_9 = 'GMS_s-crop_16_9';
+    case CROP_21_9 = 'GMS_s-crop_21_9';
+    case CROP_2_3 = 'GMS_s-crop_2_3';
     case CROP_3_2 = 'GMS_s-crop_3_2';
     case CROP_5_4 = 'GMS_s-crop_5_4';
     case CROP_7_5 = 'GMS_s-crop_7_5';
@@ -974,6 +998,7 @@ enum GMS_s: string
     case DARK_MODE = 'GMS_s-dark_mode';
     case DASHBOARD = 'GMS_s-dashboard';
     case DASHBOARD_2 = 'GMS_s-dashboard_2';
+    case DASHBOARD_2_ADD = 'GMS_s-dashboard_2_add';
     case DASHBOARD_2_EDIT = 'GMS_s-dashboard_2_edit';
     case DASHBOARD_2_GEAR = 'GMS_s-dashboard_2_gear';
     case DASHBOARD_CUSTOMIZE = 'GMS_s-dashboard_customize';
@@ -1097,6 +1122,7 @@ enum GMS_s: string
     case DISCOVER_TUNE = 'GMS_s-discover_tune';
     case DISHWASHER = 'GMS_s-dishwasher';
     case DISHWASHER_GEN = 'GMS_s-dishwasher_gen';
+    case DISPLAY_ADD = 'GMS_s-display_add';
     case DISPLAY_EXTERNAL_INPUT = 'GMS_s-display_external_input';
     case DISPLAY_SETTINGS = 'GMS_s-display_settings';
     case DISTANCE = 'GMS_s-distance';
@@ -1122,6 +1148,7 @@ enum GMS_s: string
     case DOMAIN = 'GMS_s-domain';
     case DOMAIN_ADD = 'GMS_s-domain_add';
     case DOMAIN_DISABLED = 'GMS_s-domain_disabled';
+    case DOMAIN_DISABLED_CHECK = 'GMS_s-domain_disabled_check';
     case DOMAIN_VERIFICATION = 'GMS_s-domain_verification';
     case DOMAIN_VERIFICATION_OFF = 'GMS_s-domain_verification_off';
     case DOMINO_MASK = 'GMS_s-domino_mask';
@@ -1160,11 +1187,14 @@ enum GMS_s: string
     case DRIVE_FILE_MOVE = 'GMS_s-drive_file_move';
     case DRIVE_FILE_MOVE_OUTLINE = 'GMS_s-drive_file_move_outline';
     case DRIVE_FILE_MOVE_RTL = 'GMS_s-drive_file_move_rtl';
+    case DRIVE_FILE_RENAME = 'GMS_s-drive_file_rename';
     case DRIVE_FILE_RENAME_OUTLINE = 'GMS_s-drive_file_rename_outline';
     case DRIVE_FOLDER_UPLOAD = 'GMS_s-drive_folder_upload';
+    case DRIVE_FUSIONTABLE = 'GMS_s-drive_fusiontable';
     case DRONE = 'GMS_s-drone';
     case DRONE_2 = 'GMS_s-drone_2';
     case DROPDOWN = 'GMS_s-dropdown';
+    case DROPDOWN_MENU = 'GMS_s-dropdown_menu';
     case DROPPER_EYE = 'GMS_s-dropper_eye';
     case DRY = 'GMS_s-dry';
     case DRY_CLEANING = 'GMS_s-dry_cleaning';
@@ -1317,6 +1347,7 @@ enum GMS_s: string
     case EYEGLASSES = 'GMS_s-eyeglasses';
     case EYEGLASSES_2 = 'GMS_s-eyeglasses_2';
     case EYEGLASSES_2_SOUND = 'GMS_s-eyeglasses_2_sound';
+    case EYEGLASSES_3 = 'GMS_s-eyeglasses_3';
     case FACE = 'GMS_s-face';
     case FACE_2 = 'GMS_s-face_2';
     case FACE_3 = 'GMS_s-face_3';
@@ -1416,6 +1447,7 @@ enum GMS_s: string
     case FIND_REPLACE = 'GMS_s-find_replace';
     case FINGERPRINT = 'GMS_s-fingerprint';
     case FINGERPRINT_OFF = 'GMS_s-fingerprint_off';
+    case FIRE_CHECK = 'GMS_s-fire_check';
     case FIRE_EXTINGUISHER = 'GMS_s-fire_extinguisher';
     case FIRE_HYDRANT = 'GMS_s-fire_hydrant';
     case FIRE_TRUCK = 'GMS_s-fire_truck';
@@ -1448,6 +1480,7 @@ enum GMS_s: string
     case FLIGHT = 'GMS_s-flight';
     case FLIGHT_CLASS = 'GMS_s-flight_class';
     case FLIGHT_LAND = 'GMS_s-flight_land';
+    case FLIGHT_SPARK = 'GMS_s-flight_spark';
     case FLIGHT_TAKEOFF = 'GMS_s-flight_takeoff';
     case FLIGHTS_AND_HOTELS = 'GMS_s-flights_and_hotels';
     case FLIGHTSMODE = 'GMS_s-flightsmode';
@@ -1502,6 +1535,7 @@ enum GMS_s: string
     case FOOTPRINT = 'GMS_s-footprint';
     case FOR_YOU = 'GMS_s-for_you';
     case FOREST = 'GMS_s-forest';
+    case FORK_CHART = 'GMS_s-fork_chart';
     case FORK_LEFT = 'GMS_s-fork_left';
     case FORK_RIGHT = 'GMS_s-fork_right';
     case FORK_SPOON = 'GMS_s-fork_spoon';
@@ -1581,6 +1615,7 @@ enum GMS_s: string
     case FRAME_PERSON_OFF = 'GMS_s-frame_person_off';
     case FRAME_RELOAD = 'GMS_s-frame_reload';
     case FRAME_SOURCE = 'GMS_s-frame_source';
+    case FRAME_SPARK = 'GMS_s-frame_spark';
     case FREE_CANCELLATION = 'GMS_s-free_cancellation';
     case FRONT_HAND = 'GMS_s-front_hand';
     case FRONT_LOADER = 'GMS_s-front_loader';
@@ -1625,6 +1660,7 @@ enum GMS_s: string
     case GARAGE = 'GMS_s-garage';
     case GARAGE_CHECK = 'GMS_s-garage_check';
     case GARAGE_DOOR = 'GMS_s-garage_door';
+    case GARAGE_DOOR_OPEN = 'GMS_s-garage_door_open';
     case GARAGE_HOME = 'GMS_s-garage_home';
     case GARAGE_MONEY = 'GMS_s-garage_money';
     case GARDEN_CART = 'GMS_s-garden_cart';
@@ -1643,12 +1679,14 @@ enum GMS_s: string
     case GIF_BOX = 'GMS_s-gif_box';
     case GIRL = 'GMS_s-girl';
     case GITE = 'GMS_s-gite';
+    case GITLAB = 'GMS_s-gitlab';
     case GLASS_CUP = 'GMS_s-glass_cup';
     case GLOBE = 'GMS_s-globe';
     case GLOBE_2_CANCEL = 'GMS_s-globe_2_cancel';
     case GLOBE_2_QUESTION = 'GMS_s-globe_2_question';
     case GLOBE_ASIA = 'GMS_s-globe_asia';
     case GLOBE_BOOK = 'GMS_s-globe_book';
+    case GLOBE_CLOCK = 'GMS_s-globe_clock';
     case GLOBE_LOCATION_PIN = 'GMS_s-globe_location_pin';
     case GLOBE_UK = 'GMS_s-globe_uk';
     case GLUCOSE = 'GMS_s-glucose';
@@ -1682,6 +1720,7 @@ enum GMS_s: string
     case GRID_4X4 = 'GMS_s-grid_4x4';
     case GRID_GOLDENRATIO = 'GMS_s-grid_goldenratio';
     case GRID_GUIDES = 'GMS_s-grid_guides';
+    case GRID_LAYOUT_SIDE = 'GMS_s-grid_layout_side';
     case GRID_OFF = 'GMS_s-grid_off';
     case GRID_ON = 'GMS_s-grid_on';
     case GRID_VIEW = 'GMS_s-grid_view';
@@ -1774,6 +1813,7 @@ enum GMS_s: string
     case HIGH_CHAIR = 'GMS_s-high_chair';
     case HIGH_DENSITY = 'GMS_s-high_density';
     case HIGH_QUALITY = 'GMS_s-high_quality';
+    case HIGH_QUALITY_OFF = 'GMS_s-high_quality_off';
     case HIGH_RES = 'GMS_s-high_res';
     case HIGHLIGHT = 'GMS_s-highlight';
     case HIGHLIGHT_KEYBOARD_FOCUS = 'GMS_s-highlight_keyboard_focus';
@@ -1807,6 +1847,7 @@ enum GMS_s: string
     case HOME_REPAIR_SERVICE = 'GMS_s-home_repair_service';
     case HOME_SPEAKER = 'GMS_s-home_speaker';
     case HOME_STORAGE = 'GMS_s-home_storage';
+    case HOME_STORAGE_GEAR = 'GMS_s-home_storage_gear';
     case HOME_WORK = 'GMS_s-home_work';
     case HORIZONTAL_ALIGN_CENTER = 'GMS_s-horizontal_align_center';
     case HORIZONTAL_ALIGN_LEFT = 'GMS_s-horizontal_align_left';
@@ -1853,6 +1894,7 @@ enum GMS_s: string
     case ICE_SKATING = 'GMS_s-ice_skating';
     case ICECREAM = 'GMS_s-icecream';
     case ID_CARD = 'GMS_s-id_card';
+    case ID_CARD_2 = 'GMS_s-id_card_2';
     case IDENTITY_AWARE_PROXY = 'GMS_s-identity_aware_proxy';
     case IDENTITY_PLATFORM = 'GMS_s-identity_platform';
     case IFL = 'GMS_s-ifl';
@@ -1887,6 +1929,7 @@ enum GMS_s: string
     case INK_ERASER_OFF = 'GMS_s-ink_eraser_off';
     case INK_HIGHLIGHTER = 'GMS_s-ink_highlighter';
     case INK_HIGHLIGHTER_MOVE = 'GMS_s-ink_highlighter_move';
+    case INK_HIGHLIGHTER_OFF = 'GMS_s-ink_highlighter_off';
     case INK_MARKER = 'GMS_s-ink_marker';
     case INK_PEN = 'GMS_s-ink_pen';
     case INK_SELECTION = 'GMS_s-ink_selection';
@@ -1915,6 +1958,7 @@ enum GMS_s: string
     case JAPANESE_CURRY = 'GMS_s-japanese_curry';
     case JAPANESE_FLAG = 'GMS_s-japanese_flag';
     case JAVASCRIPT = 'GMS_s-javascript';
+    case JEWELRY = 'GMS_s-jewelry';
     case JOIN = 'GMS_s-join';
     case JOIN_FULL = 'GMS_s-join_full';
     case JOIN_INNER = 'GMS_s-join_inner';
@@ -2026,12 +2070,15 @@ enum GMS_s: string
     case LIFT_TO_TALK = 'GMS_s-lift_to_talk';
     case LIGHT = 'GMS_s-light';
     case LIGHT_GROUP = 'GMS_s-light_group';
+    case LIGHT_GROUP_2 = 'GMS_s-light_group_2';
     case LIGHT_MODE = 'GMS_s-light_mode';
+    case LIGHT_MODE_AUTO = 'GMS_s-light_mode_auto';
     case LIGHT_OFF = 'GMS_s-light_off';
     case LIGHTBULB = 'GMS_s-lightbulb';
     case LIGHTBULB_2 = 'GMS_s-lightbulb_2';
     case LIGHTBULB_CIRCLE = 'GMS_s-lightbulb_circle';
     case LIGHTNING_STAND = 'GMS_s-lightning_stand';
+    case LIGHTSTRIP = 'GMS_s-lightstrip';
     case LINE_AXIS = 'GMS_s-line_axis';
     case LINE_CURVE = 'GMS_s-line_curve';
     case LINE_END = 'GMS_s-line_end';
@@ -2057,9 +2104,11 @@ enum GMS_s: string
     case LIPS = 'GMS_s-lips';
     case LIQUOR = 'GMS_s-liquor';
     case LIST = 'GMS_s-list';
+    case LIST_2 = 'GMS_s-list_2';
     case LIST_ALT = 'GMS_s-list_alt';
     case LIST_ALT_ADD = 'GMS_s-list_alt_add';
     case LIST_ALT_CHECK = 'GMS_s-list_alt_check';
+    case LIST_ARROW = 'GMS_s-list_arrow';
     case LISTS = 'GMS_s-lists';
     case LIVE_HELP = 'GMS_s-live_help';
     case LIVE_TV = 'GMS_s-live_tv';
@@ -2086,6 +2135,7 @@ enum GMS_s: string
     case LOCAL_POST_OFFICE = 'GMS_s-local_post_office';
     case LOCAL_SEE = 'GMS_s-local_see';
     case LOCAL_SHIPPING = 'GMS_s-local_shipping';
+    case LOCAL_SHIPPING_SPARK = 'GMS_s-local_shipping_spark';
     case LOCAL_TAXI = 'GMS_s-local_taxi';
     case LOCATION_AUTOMATION = 'GMS_s-location_automation';
     case LOCATION_AWAY = 'GMS_s-location_away';
@@ -2139,6 +2189,7 @@ enum GMS_s: string
     case MAIL_LOCK = 'GMS_s-mail_lock';
     case MAIL_OFF = 'GMS_s-mail_off';
     case MAIL_SHIELD = 'GMS_s-mail_shield';
+    case MAIL_SPARK = 'GMS_s-mail_spark';
     case MALE = 'GMS_s-male';
     case MAN = 'GMS_s-man';
     case MAN_2 = 'GMS_s-man_2';
@@ -2244,6 +2295,7 @@ enum GMS_s: string
     case MOBILE_CHAT = 'GMS_s-mobile_chat';
     case MOBILE_CHECK = 'GMS_s-mobile_check';
     case MOBILE_CODE = 'GMS_s-mobile_code';
+    case MOBILE_DOCK = 'GMS_s-mobile_dock';
     case MOBILE_DOTS = 'GMS_s-mobile_dots';
     case MOBILE_FRIENDLY = 'GMS_s-mobile_friendly';
     case MOBILE_GEAR = 'GMS_s-mobile_gear';
@@ -2355,6 +2407,7 @@ enum GMS_s: string
     case MOVED_LOCATION = 'GMS_s-moved_location';
     case MOVIE = 'GMS_s-movie';
     case MOVIE_EDIT = 'GMS_s-movie_edit';
+    case MOVIE_EDIT_OFF = 'GMS_s-movie_edit_off';
     case MOVIE_FILTER = 'GMS_s-movie_filter';
     case MOVIE_INFO = 'GMS_s-movie_info';
     case MOVIE_OFF = 'GMS_s-movie_off';
@@ -2620,6 +2673,7 @@ enum GMS_s: string
     case PARTY_MODE = 'GMS_s-party_mode';
     case PASSKEY = 'GMS_s-passkey';
     case PASSPORT = 'GMS_s-passport';
+    case PASSPORT_SPARK = 'GMS_s-passport_spark';
     case PASSWORD = 'GMS_s-password';
     case PASSWORD_2 = 'GMS_s-password_2';
     case PASSWORD_2_OFF = 'GMS_s-password_2_off';
@@ -2738,7 +2792,10 @@ enum GMS_s: string
     case PIN = 'GMS_s-pin';
     case PIN_DROP = 'GMS_s-pin_drop';
     case PIN_END = 'GMS_s-pin_end';
+    case PIN_HISTORY = 'GMS_s-pin_history';
     case PIN_INVOKE = 'GMS_s-pin_invoke';
+    case PIN_ROAD = 'GMS_s-pin_road';
+    case PIN_ROAD_2 = 'GMS_s-pin_road_2';
     case PINBOARD = 'GMS_s-pinboard';
     case PINBOARD_UNREAD = 'GMS_s-pinboard_unread';
     case PINCH = 'GMS_s-pinch';
@@ -2938,6 +2995,7 @@ enum GMS_s: string
     case REQUEST_PAGE = 'GMS_s-request_page';
     case REQUEST_QUOTE = 'GMS_s-request_quote';
     case RESET_BRIGHTNESS = 'GMS_s-reset_brightness';
+    case RESET_COLORS = 'GMS_s-reset_colors';
     case RESET_EXPOSURE = 'GMS_s-reset_exposure';
     case RESET_FOCUS = 'GMS_s-reset_focus';
     case RESET_IMAGE = 'GMS_s-reset_image';
@@ -3042,6 +3100,7 @@ enum GMS_s: string
     case SCREEN_ROTATION_UP = 'GMS_s-screen_rotation_up';
     case SCREEN_SEARCH_DESKTOP = 'GMS_s-screen_search_desktop';
     case SCREEN_SHARE = 'GMS_s-screen_share';
+    case SCREEN_SPARK_PAUSE = 'GMS_s-screen_spark_pause';
     case SCREENCAST = 'GMS_s-screencast';
     case SCREENSHOT = 'GMS_s-screenshot';
     case SCREENSHOT_FRAME = 'GMS_s-screenshot_frame';
@@ -3069,8 +3128,10 @@ enum GMS_s: string
     case SEAT_COOL_RIGHT = 'GMS_s-seat_cool_right';
     case SEAT_HEAT_LEFT = 'GMS_s-seat_heat_left';
     case SEAT_HEAT_RIGHT = 'GMS_s-seat_heat_right';
+    case SEAT_READ = 'GMS_s-seat_read';
     case SEAT_VENT_LEFT = 'GMS_s-seat_vent_left';
     case SEAT_VENT_RIGHT = 'GMS_s-seat_vent_right';
+    case SEAT_WINDOW = 'GMS_s-seat_window';
     case SECURITY = 'GMS_s-security';
     case SECURITY_KEY = 'GMS_s-security_key';
     case SECURITY_UPDATE_GOOD = 'GMS_s-security_update_good';
@@ -3086,6 +3147,7 @@ enum GMS_s: string
     case SELF_CARE = 'GMS_s-self_care';
     case SELF_IMPROVEMENT = 'GMS_s-self_improvement';
     case SELL = 'GMS_s-sell';
+    case SELL_CLOUD = 'GMS_s-sell_cloud';
     case SEND = 'GMS_s-send';
     case SEND_AND_ARCHIVE = 'GMS_s-send_and_archive';
     case SEND_MONEY = 'GMS_s-send_money';
@@ -3140,6 +3202,7 @@ enum GMS_s: string
     case SETTINGS_PHOTO_CAMERA = 'GMS_s-settings_photo_camera';
     case SETTINGS_POWER = 'GMS_s-settings_power';
     case SETTINGS_REMOTE = 'GMS_s-settings_remote';
+    case SETTINGS_SCREEN = 'GMS_s-settings_screen';
     case SETTINGS_SEATING = 'GMS_s-settings_seating';
     case SETTINGS_SLOW_MOTION = 'GMS_s-settings_slow_motion';
     case SETTINGS_SUGGEST = 'GMS_s-settings_suggest';
@@ -3149,6 +3212,8 @@ enum GMS_s: string
     case SETTINGS_VOICE = 'GMS_s-settings_voice';
     case SETTOP_COMPONENT = 'GMS_s-settop_component';
     case SEVERE_COLD = 'GMS_s-severe_cold';
+    case SHADES = 'GMS_s-shades';
+    case SHADES_CLOSED = 'GMS_s-shades_closed';
     case SHADOW = 'GMS_s-shadow';
     case SHADOW_ADD = 'GMS_s-shadow_add';
     case SHADOW_MINUS = 'GMS_s-shadow_minus';
@@ -3166,11 +3231,13 @@ enum GMS_s: string
     case SHELF_POSITION = 'GMS_s-shelf_position';
     case SHELVES = 'GMS_s-shelves';
     case SHIELD = 'GMS_s-shield';
+    case SHIELD_CARD = 'GMS_s-shield_card';
     case SHIELD_LOCK = 'GMS_s-shield_lock';
     case SHIELD_LOCKED = 'GMS_s-shield_locked';
     case SHIELD_MOON = 'GMS_s-shield_moon';
     case SHIELD_PERSON = 'GMS_s-shield_person';
     case SHIELD_QUESTION = 'GMS_s-shield_question';
+    case SHIELD_RADAR = 'GMS_s-shield_radar';
     case SHIELD_SPARK = 'GMS_s-shield_spark';
     case SHIELD_TOGGLE = 'GMS_s-shield_toggle';
     case SHIELD_WATCH = 'GMS_s-shield_watch';
@@ -3202,6 +3269,7 @@ enum GMS_s: string
     case SIDE_NAVIGATION = 'GMS_s-side_navigation';
     case SIGN_LANGUAGE = 'GMS_s-sign_language';
     case SIGN_LANGUAGE_2 = 'GMS_s-sign_language_2';
+    case SIGN_LANGUAGE_OFF = 'GMS_s-sign_language_off';
     case SIGNAL_CELLULAR_0_BAR = 'GMS_s-signal_cellular_0_bar';
     case SIGNAL_CELLULAR_1_BAR = 'GMS_s-signal_cellular_1_bar';
     case SIGNAL_CELLULAR_2_BAR = 'GMS_s-signal_cellular_2_bar';
@@ -3211,6 +3279,7 @@ enum GMS_s: string
     case SIGNAL_CELLULAR_ALT = 'GMS_s-signal_cellular_alt';
     case SIGNAL_CELLULAR_ALT_1_BAR = 'GMS_s-signal_cellular_alt_1_bar';
     case SIGNAL_CELLULAR_ALT_2_BAR = 'GMS_s-signal_cellular_alt_2_bar';
+    case SIGNAL_CELLULAR_ALT_OFF = 'GMS_s-signal_cellular_alt_off';
     case SIGNAL_CELLULAR_CONNECTED_NO_INTERNET_0_BAR = 'GMS_s-signal_cellular_connected_no_internet_0_bar';
     case SIGNAL_CELLULAR_CONNECTED_NO_INTERNET_4_BAR = 'GMS_s-signal_cellular_connected_no_internet_4_bar';
     case SIGNAL_CELLULAR_NODATA = 'GMS_s-signal_cellular_nodata';
@@ -3228,7 +3297,9 @@ enum GMS_s: string
     case SIGNPOST = 'GMS_s-signpost';
     case SIM_CARD = 'GMS_s-sim_card';
     case SIM_CARD_DOWNLOAD = 'GMS_s-sim_card_download';
+    case SIM_CARD_LOCK = 'GMS_s-sim_card_lock';
     case SIMULATION = 'GMS_s-simulation';
+    case SINGLE_ARROW = 'GMS_s-single_arrow';
     case SINGLE_BED = 'GMS_s-single_bed';
     case SIP = 'GMS_s-sip';
     case SIREN = 'GMS_s-siren';
@@ -3266,9 +3337,11 @@ enum GMS_s: string
     case SMOKING_ROOMS = 'GMS_s-smoking_rooms';
     case SMS = 'GMS_s-sms';
     case SMS_FAILED = 'GMS_s-sms_failed';
+    case SNAIL = 'GMS_s-snail';
     case SNIPPET_FOLDER = 'GMS_s-snippet_folder';
     case SNOOZE = 'GMS_s-snooze';
     case SNOWBOARDING = 'GMS_s-snowboarding';
+    case SNOWFLAKE = 'GMS_s-snowflake';
     case SNOWING = 'GMS_s-snowing';
     case SNOWING_HEAVY = 'GMS_s-snowing_heavy';
     case SNOWMOBILE = 'GMS_s-snowmobile';
@@ -3286,6 +3359,7 @@ enum GMS_s: string
     case SOUND_DETECTION_GLASS_BREAK = 'GMS_s-sound_detection_glass_break';
     case SOUND_DETECTION_LOUD_SOUND = 'GMS_s-sound_detection_loud_sound';
     case SOUND_SAMPLER = 'GMS_s-sound_sampler';
+    case SOUNDBAR = 'GMS_s-soundbar';
     case SOUP_KITCHEN = 'GMS_s-soup_kitchen';
     case SOURCE_ENVIRONMENT = 'GMS_s-source_environment';
     case SOURCE_NOTES = 'GMS_s-source_notes';
@@ -3296,11 +3370,13 @@ enum GMS_s: string
     case SPA = 'GMS_s-spa';
     case SPACE_BAR = 'GMS_s-space_bar';
     case SPACE_DASHBOARD = 'GMS_s-space_dashboard';
+    case SPACE_DASHBOARD_2 = 'GMS_s-space_dashboard_2';
     case SPATIAL_AUDIO = 'GMS_s-spatial_audio';
     case SPATIAL_AUDIO_OFF = 'GMS_s-spatial_audio_off';
     case SPATIAL_SPEAKER = 'GMS_s-spatial_speaker';
     case SPATIAL_TRACKING = 'GMS_s-spatial_tracking';
     case SPEAKER = 'GMS_s-speaker';
+    case SPEAKER_2 = 'GMS_s-speaker_2';
     case SPEAKER_GROUP = 'GMS_s-speaker_group';
     case SPEAKER_NOTES = 'GMS_s-speaker_notes';
     case SPEAKER_NOTES_OFF = 'GMS_s-speaker_notes_off';
@@ -3308,6 +3384,7 @@ enum GMS_s: string
     case SPECIAL_CHARACTER = 'GMS_s-special_character';
     case SPECIFIC_GRAVITY = 'GMS_s-specific_gravity';
     case SPEECH_TO_TEXT = 'GMS_s-speech_to_text';
+    case SPEECH_TO_TEXT_2 = 'GMS_s-speech_to_text_2';
     case SPEED = 'GMS_s-speed';
     case SPEED_0_25 = 'GMS_s-speed_0_25';
     case SPEED_0_2X = 'GMS_s-speed_0_2x';
@@ -3322,10 +3399,14 @@ enum GMS_s: string
     case SPEED_1_5X = 'GMS_s-speed_1_5x';
     case SPEED_1_75 = 'GMS_s-speed_1_75';
     case SPEED_1_7X = 'GMS_s-speed_1_7x';
+    case SPEED_2 = 'GMS_s-speed_2';
     case SPEED_2X = 'GMS_s-speed_2x';
+    case SPEED_3 = 'GMS_s-speed_3';
+    case SPEED_4 = 'GMS_s-speed_4';
     case SPEED_CAMERA = 'GMS_s-speed_camera';
     case SPELLCHECK = 'GMS_s-spellcheck';
     case SPLIT_SCENE = 'GMS_s-split_scene';
+    case SPLIT_SCENE_2 = 'GMS_s-split_scene_2';
     case SPLIT_SCENE_DOWN = 'GMS_s-split_scene_down';
     case SPLIT_SCENE_LEFT = 'GMS_s-split_scene_left';
     case SPLIT_SCENE_RIGHT = 'GMS_s-split_scene_right';
@@ -3405,6 +3486,7 @@ enum GMS_s: string
     case STAY_CURRENT_PORTRAIT = 'GMS_s-stay_current_portrait';
     case STAY_PRIMARY_LANDSCAPE = 'GMS_s-stay_primary_landscape';
     case STAY_PRIMARY_PORTRAIT = 'GMS_s-stay_primary_portrait';
+    case STEERING_WHEEL_COOL = 'GMS_s-steering_wheel_cool';
     case STEERING_WHEEL_HEAT = 'GMS_s-steering_wheel_heat';
     case STEP = 'GMS_s-step';
     case STEP_INTO = 'GMS_s-step_into';
@@ -3460,6 +3542,7 @@ enum GMS_s: string
     case SUBTITLES_OFF = 'GMS_s-subtitles_off';
     case SUBWAY = 'GMS_s-subway';
     case SUBWAY_WALK = 'GMS_s-subway_walk';
+    case SUBWOOFER = 'GMS_s-subwoofer';
     case SUMMARIZE = 'GMS_s-summarize';
     case SUNNY = 'GMS_s-sunny';
     case SUNNY_SNOWING = 'GMS_s-sunny_snowing';
@@ -3501,6 +3584,7 @@ enum GMS_s: string
     case SWITCH_ACCOUNT = 'GMS_s-switch_account';
     case SWITCH_CAMERA = 'GMS_s-switch_camera';
     case SWITCH_LEFT = 'GMS_s-switch_left';
+    case SWITCH_OFF = 'GMS_s-switch_off';
     case SWITCH_RIGHT = 'GMS_s-switch_right';
     case SWITCH_VIDEO = 'GMS_s-switch_video';
     case SWITCHES = 'GMS_s-switches';
@@ -3573,6 +3657,8 @@ enum GMS_s: string
     case TEMPLE_HINDU = 'GMS_s-temple_hindu';
     case TENANCY = 'GMS_s-tenancy';
     case TERMINAL = 'GMS_s-terminal';
+    case TERMINAL_2 = 'GMS_s-terminal_2';
+    case TERMINAL_ADD = 'GMS_s-terminal_add';
     case TEXT_AD = 'GMS_s-text_ad';
     case TEXT_AD_OFF = 'GMS_s-text_ad_off';
     case TEXT_COMPARE = 'GMS_s-text_compare';
@@ -3632,6 +3718,8 @@ enum GMS_s: string
     case TILE_LARGE = 'GMS_s-tile_large';
     case TILE_MEDIUM = 'GMS_s-tile_medium';
     case TILE_SMALL = 'GMS_s-tile_small';
+    case TILT_ARROW_DOWN = 'GMS_s-tilt_arrow_down';
+    case TILT_ARROW_UP = 'GMS_s-tilt_arrow_up';
     case TIME_AUTO = 'GMS_s-time_auto';
     case TIMELAPSE = 'GMS_s-timelapse';
     case TIMELINE = 'GMS_s-timeline';
@@ -3682,6 +3770,7 @@ enum GMS_s: string
     case TOTAL_DISSOLVED_SOLIDS = 'GMS_s-total_dissolved_solids';
     case TOUCH_APP = 'GMS_s-touch_app';
     case TOUCH_DOUBLE = 'GMS_s-touch_double';
+    case TOUCH_DOUBLE_2 = 'GMS_s-touch_double_2';
     case TOUCH_LONG = 'GMS_s-touch_long';
     case TOUCH_TRIPLE = 'GMS_s-touch_triple';
     case TOUCHPAD_MOUSE = 'GMS_s-touchpad_mouse';
@@ -3713,7 +3802,9 @@ enum GMS_s: string
     case TRANSITION_PUSH = 'GMS_s-transition_push';
     case TRANSITION_SLIDE = 'GMS_s-transition_slide';
     case TRANSLATE = 'GMS_s-translate';
+    case TRANSLATE_CC = 'GMS_s-translate_cc';
     case TRANSLATE_INDIC = 'GMS_s-translate_indic';
+    case TRANSLATE_SUBTITLES = 'GMS_s-translate_subtitles';
     case TRANSPORTATION = 'GMS_s-transportation';
     case TRAVEL = 'GMS_s-travel';
     case TRAVEL_EXPLORE = 'GMS_s-travel_explore';
@@ -3796,6 +3887,8 @@ enum GMS_s: string
     case USER_ATTRIBUTES = 'GMS_s-user_attributes';
     case VACCINES = 'GMS_s-vaccines';
     case VACUUM = 'GMS_s-vacuum';
+    case VACUUM_2 = 'GMS_s-vacuum_2';
+    case VACUUM_2_ON = 'GMS_s-vacuum_2_on';
     case VALVE = 'GMS_s-valve';
     case VAPE_FREE = 'GMS_s-vape_free';
     case VAPING_ROOMS = 'GMS_s-vaping_rooms';
@@ -3822,6 +3915,8 @@ enum GMS_s: string
     case VIDEO_CAMERA_FRONT_OFF = 'GMS_s-video_camera_front_off';
     case VIDEO_CHAT = 'GMS_s-video_chat';
     case VIDEO_FILE = 'GMS_s-video_file';
+    case VIDEO_FRAME_COPY = 'GMS_s-video_frame_copy';
+    case VIDEO_FRAME_SAVE = 'GMS_s-video_frame_save';
     case VIDEO_LABEL = 'GMS_s-video_label';
     case VIDEO_LIBRARY = 'GMS_s-video_library';
     case VIDEO_SEARCH = 'GMS_s-video_search';
@@ -3891,6 +3986,7 @@ enum GMS_s: string
     case VR180_CREATE2D = 'GMS_s-vr180_create2d';
     case VR180_CREATE2D_OFF = 'GMS_s-vr180_create2d_off';
     case VRPANO = 'GMS_s-vrpano';
+    case WALK_BIKE = 'GMS_s-walk_bike';
     case WALL_ART = 'GMS_s-wall_art';
     case WALL_LAMP = 'GMS_s-wall_lamp';
     case WALLET = 'GMS_s-wallet';
@@ -3908,6 +4004,7 @@ enum GMS_s: string
     case WATCH_ALERT = 'GMS_s-watch_alert';
     case WATCH_ARROW = 'GMS_s-watch_arrow';
     case WATCH_ARROW_DOWN = 'GMS_s-watch_arrow_down';
+    case WATCH_BUTTON = 'GMS_s-watch_button';
     case WATCH_BUTTON_PRESS = 'GMS_s-watch_button_press';
     case WATCH_CHECK = 'GMS_s-watch_check';
     case WATCH_LOCK = 'GMS_s-watch_lock';
@@ -3921,6 +4018,7 @@ enum GMS_s: string
     case WATER_DAMAGE = 'GMS_s-water_damage';
     case WATER_DO = 'GMS_s-water_do';
     case WATER_DROP = 'GMS_s-water_drop';
+    case WATER_DROPS = 'GMS_s-water_drops';
     case WATER_EC = 'GMS_s-water_ec';
     case WATER_FULL = 'GMS_s-water_full';
     case WATER_HEATER = 'GMS_s-water_heater';
@@ -3941,6 +4039,7 @@ enum GMS_s: string
     case WB_SHADE = 'GMS_s-wb_shade';
     case WB_SUNNY = 'GMS_s-wb_sunny';
     case WB_TWILIGHT = 'GMS_s-wb_twilight';
+    case WB_TWILIGHT_2 = 'GMS_s-wb_twilight_2';
     case WC = 'GMS_s-wc';
     case WEATHER_HAIL = 'GMS_s-weather_hail';
     case WEATHER_MIX = 'GMS_s-weather_mix';
@@ -3979,6 +4078,7 @@ enum GMS_s: string
     case WIFI_CALLING_BAR_2 = 'GMS_s-wifi_calling_bar_2';
     case WIFI_CALLING_BAR_3 = 'GMS_s-wifi_calling_bar_3';
     case WIFI_CHANNEL = 'GMS_s-wifi_channel';
+    case WIFI_DEVICE = 'GMS_s-wifi_device';
     case WIFI_FIND = 'GMS_s-wifi_find';
     case WIFI_HOME = 'GMS_s-wifi_home';
     case WIFI_LOCK = 'GMS_s-wifi_lock';
@@ -4007,6 +4107,7 @@ enum GMS_s: string
     case WORK_HISTORY = 'GMS_s-work_history';
     case WORK_UPDATE = 'GMS_s-work_update';
     case WORKSPACE_PREMIUM = 'GMS_s-workspace_premium';
+    case WORKSPACE_STUDIO = 'GMS_s-workspace_studio';
     case WORKSPACES = 'GMS_s-workspaces';
     case WORKSPACES_OUTLINE = 'GMS_s-workspaces_outline';
     case WOUNDS_INJURIES = 'GMS_s-wounds_injuries';
@@ -4021,7 +4122,9 @@ enum GMS_s: string
     case YOSHOKU = 'GMS_s-yoshoku';
     case YOUR_TRIPS = 'GMS_s-your_trips';
     case YOUTUBE_ACTIVITY = 'GMS_s-youtube_activity';
+    case YOUTUBE_ACTIVITY_2 = 'GMS_s-youtube_activity_2';
     case YOUTUBE_SEARCHED_FOR = 'GMS_s-youtube_searched_for';
+    case YOUTUBE_VIDEO = 'GMS_s-youtube_video';
     case ZONE_PERSON_ALERT = 'GMS_s-zone_person_alert';
     case ZONE_PERSON_IDLE = 'GMS_s-zone_person_idle';
     case ZONE_PERSON_URGENT = 'GMS_s-zone_person_urgent';
